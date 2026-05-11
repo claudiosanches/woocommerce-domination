@@ -2,15 +2,18 @@
 /**
  * Plugin Name:          DOMINATION! Let WooCommerce take control of your dashboard
  * Plugin URI:           https://github.com/claudiosanches/woocommerce-domination
- * Description:          Allows the WooCommerce take the control of your WordPress admin.
+ * Description:          Allows WooCommerce to take control of your WordPress admin.
  * Author:               Claudio Sanches
  * Author URI:           https://claudiosanches.com
- * Version:              1.2.0
- * License:              GPL-3.0
+ * Version:              2.0.0
+ * License:              GPL-3.0-or-later
+ * License URI:          https://www.gnu.org/licenses/gpl-3.0.html
  * Text Domain:          woocommerce-domination
  * Domain Path:          /languages
- * WC requires at least: 3.0.0
- * WC tested up to:      3.7.0
+ * Requires at least:    6.5
+ * Requires PHP:         7.4
+ * WC requires at least: 8.2
+ * WC tested up to:      9.8
  *
  * DOMINATION! Let WooCommerce take control of your dashboard is free software:
  * you can redistribute it and/or modify it under the terms of the
@@ -31,8 +34,18 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WC_DOMINATION_VERSION', '1.2.0' );
+define( 'WC_DOMINATION_VERSION', '2.0.0' );
 define( 'WC_DOMINATION_PLUGIN_FILE', __FILE__ );
+
+// Declare High-Performance Order Storage (HPOS / custom_order_tables) compatibility.
+add_action(
+	'before_woocommerce_init',
+	function () {
+		if ( class_exists( \Automattic\WooCommerce\Utilities\FeaturesUtil::class ) ) {
+			\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'custom_order_tables', __FILE__, true );
+		}
+	}
+);
 
 if ( ! class_exists( 'WC_Domination' ) ) {
 	include_once dirname( __FILE__ ) . '/includes/class-wc-domination.php';
