@@ -1,11 +1,10 @@
 /**
- * Custom admin menu icons.
+ * DOMINATION! Let WooCommerce take control of your dashboard
+ *
+ * Styles for the plugin's admin-bar nodes.
  */
-#wp-admin-bar-wc-orders .ab-icon:before,
-#wp-admin-bar-wc-reports .ab-icon:before {
-	font-size: 16px;
-}
 
-#adminmenu #menu-posts-shop_coupon div.wp-menu-image {
-	background-image: none;
+#wp-admin-bar-wc-orders .ab-icon::before,
+#wp-admin-bar-wc-reports .ab-icon::before {
+	font-size: 16px;
 }

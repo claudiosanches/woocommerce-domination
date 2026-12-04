@@ -1,80 +1,87 @@
-# Copyright (C) 2019 Claudio Sanches
-# This file is distributed under the GPL-3.0.
+# Copyright (C) 2026 Claudio Sanches
+# This file is distributed under the GPL-3.0-or-later license.
 msgid ""
 msgstr ""
-"Project-Id-Version: DOMINATION! Let WooCommerce take control of your "
-"dashboard 1.2.0\n"
-"Report-Msgid-Bugs-To: "
-"https://wordpress.org/support/plugin/woocommerce-domination\n"
-"POT-Creation-Date: 2019-09-20 23:13:35+00:00\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2019-MO-DA HO:MI+ZONE\n"
+"Project-Id-Version: DOMINATION! Let WooCommerce take control of your dashboard 2.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woocommerce-domination\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
-"X-Generator: grunt-wp-i18n 1.0.3\n"
+"POT-Creation-Date: 2026-05-10T00:00:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: WP-CLI 2.x\n"
+"X-Domain: woocommerce-domination\n"
 
-#: includes/admin/class-wc-domination-admin.php:57
-#: includes/class-wc-domination-admin-bar.php:53
-msgid "Reports"
+#. Plugin Name of the plugin
+#: woocommerce-domination.php
+msgid "DOMINATION! Let WooCommerce take control of your dashboard"
 msgstr ""
 
-#: includes/admin/class-wc-domination-admin.php:60
-#: includes/admin/class-wc-domination-admin.php:194
-#: includes/class-wc-domination-admin-bar.php:67
-msgid "Customers"
+#. Plugin URI of the plugin
+#: woocommerce-domination.php
+msgid "https://github.com/claudiosanches/woocommerce-domination"
 msgstr ""
 
-#: includes/class-wc-domination-admin-bar.php:30
+#. Description of the plugin
+#: woocommerce-domination.php
+msgid "Allows WooCommerce to take control of your WordPress admin."
+msgstr ""
+
+#. Author of the plugin
+#: woocommerce-domination.php
+msgid "Claudio Sanches"
+msgstr ""
+
+#. Author URI of the plugin
+#: woocommerce-domination.php
+msgid "https://claudiosanches.com"
+msgstr ""
+
+#: includes/class-wc-domination.php:57
+#. translators: 1: WooCommerce link, 2: required version
+msgid "You must install and activate %1$s %2$s or later for DOMINATION! to work."
+msgstr ""
+
+#: includes/class-wc-domination.php:59
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/class-wc-domination.php:62
+msgid "DOMINATION! is inactive."
+msgstr ""
+
+#: includes/class-wc-domination-admin-bar.php:25
+#: includes/admin/class-wc-domination-admin.php:36
 msgid "Orders"
 msgstr ""
 
-#: includes/class-wc-domination-admin-bar.php:35
+#: includes/admin/class-wc-domination-admin.php:36
+msgctxt "Admin menu name"
+msgid "Orders"
+msgstr ""
+
+#: includes/class-wc-domination-admin-bar.php:30
 #. translators: %d: amount of orders
 msgid "%d order pending"
 msgid_plural "%d orders pending"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-wc-domination-admin-bar.php:55
-msgid "view reports"
+#: includes/class-wc-domination-admin-bar.php:45
+#: includes/admin/class-wc-domination-admin.php:53
+#: includes/admin/class-wc-domination-admin.php:54
+msgid "Analytics"
 msgstr ""
 
-#: includes/class-wc-domination.php:72
-#. translators: %s: WooCommerce URL
-msgid "DOMINATION! is inactive."
+#: includes/class-wc-domination-admin-bar.php:46
+msgid "View analytics"
 msgstr ""
 
-#: includes/class-wc-domination.php:72
-msgid "You must install and active the %s 2.1 or later for the DOMINATION! work."
-msgstr ""
-
-#: includes/class-wc-domination.php:72
-msgid "WooCommerce"
-msgstr ""
-
-#. Plugin Name of the plugin/theme
-msgid "DOMINATION! Let WooCommerce take control of your dashboard"
-msgstr ""
-
-#. Plugin URI of the plugin/theme
-msgid "https://github.com/claudiosanches/woocommerce-domination"
-msgstr ""
-
-#. Description of the plugin/theme
-msgid "Allows the WooCommerce take the control of your WordPress admin."
-msgstr ""
-
-#. Author of the plugin/theme
-msgid "Claudio Sanches"
-msgstr ""
-
-#. Author URI of the plugin/theme
-msgid "https://claudiosanches.com"
-msgstr ""
-
-#: includes/admin/class-wc-domination-admin.php:47
-msgctxt "Admin menu name"
-msgid "Orders"
+#: includes/class-wc-domination-admin-bar.php:56
+#: includes/admin/class-wc-domination-admin.php:62
+#: includes/admin/class-wc-domination-admin.php:63
+msgid "Customers"
 msgstr ""
